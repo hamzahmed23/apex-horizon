@@ -4,7 +4,7 @@ A 3D racing game for Windows. Three cars, four tracks, and a driver who walks up
 
 ## Download
 
-Download [ApexHorizonSetup.exe](https://github.com/hamzahmed23/apex-horizon/releases/download/v1.0.0/ApexHorizonSetup.exe) (97.8 MB) and run it. It installs into your user folder, needs no administrator rights, and puts a shortcut on your desktop and in the Start menu.
+Download [ApexHorizonSetup.exe](https://github.com/hamzahmed23/apex-horizon/releases/download/v1.0.1/ApexHorizonSetup.exe) (124 MB) and run it. It installs into your user folder, needs no administrator rights, and puts a shortcut on your desktop and in the Start menu.
 
 The build is not code-signed, so Windows may show a SmartScreen warning the first time you open it. Choose **More info** and then **Run anyway**.
 
