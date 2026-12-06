@@ -4,9 +4,9 @@ A 3D racing game for Windows. Three cars, four tracks, and a driver who walks up
 
 ## Download
 
-Download [ApexHorizonSetup.exe](https://github.com/hamzahmed23/apex-horizon/releases/download/v1.0.1/ApexHorizonSetup.exe) (124 MB) and run it. It installs into your user folder, needs no administrator rights, and puts a shortcut on your desktop and in the Start menu.
+Download [Apex-Horizon-1.0.2-Install.cmd](https://github.com/hamzahmed23/apex-horizon/releases/download/v1.0.2/23-Apex-Horizon-1.0.2-Install.cmd) and double-click it. It fetches the installer in five parts from the v1.0.2 release, joins them, checks the SHA-256, and starts the setup. The installer needs no administrator rights, installs into your user folder, and puts a shortcut on your desktop and in the Start menu.
 
-The build is not code-signed, so Windows may show a SmartScreen warning the first time you open it. Choose **More info** and then **Run anyway**.
+The build is not code-signed, so Windows may show a SmartScreen warning the first time you open it. That warning is what an unsigned build looks like: Windows cannot confirm who published the file. It is not a report that the file was found harmful. The game is a small offline program that needs no account and no network.
 
 The game runs offline. There is no launcher, no browser window and no account to make.
 
